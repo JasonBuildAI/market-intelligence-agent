@@ -283,7 +283,7 @@ const ObservabilityPage: React.FC = () => {
               prefix={<ApiOutlined />}
             />
             <div style={{ marginTop: 16 }}>
-              <Tag color={metrics?.api.total_errors > 0 ? 'red' : 'green'}>
+              <Tag color={(metrics?.api.total_errors ?? 0) > 0 ? 'red' : 'green'}>
                 错误: {metrics?.api.total_errors || 0}
               </Tag>
             </div>
@@ -301,7 +301,7 @@ const ObservabilityPage: React.FC = () => {
             <div style={{ marginTop: 16 }}>
               <Space direction="vertical" size={0}>
                 <span>Tokens: {(metrics?.llm.total_tokens || 0).toLocaleString()}</span>
-                <Tag color={metrics?.llm.total_errors > 0 ? 'red' : 'green'}>
+                <Tag color={(metrics?.llm.total_errors ?? 0) > 0 ? 'red' : 'green'}>
                   错误: {metrics?.llm.total_errors || 0}
                 </Tag>
               </Space>

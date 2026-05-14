@@ -285,7 +285,7 @@ const LLMConfigPage: React.FC = () => {
       render: (caps: string[]) => (
         <Space wrap>
           {caps.map(cap => (
-            <Tag key={cap} size="small">{CAPABILITY_LABELS[cap] || cap}</Tag>
+            <Tag key={cap}>{CAPABILITY_LABELS[cap] || cap}</Tag>
           ))}
         </Space>
       ),
@@ -295,8 +295,8 @@ const LLMConfigPage: React.FC = () => {
       key: 'params',
       render: (_: any, record: LLMConfig) => (
         <Tooltip title={`Temperature: ${record.temperature}, Max Tokens: ${record.max_tokens}`}>
-          <Tag size="small">T:{record.temperature}</Tag>
-          <Tag size="small">Max:{record.max_tokens}</Tag>
+          <Tag>T:{record.temperature}</Tag>
+          <Tag>Max:{record.max_tokens}</Tag>
         </Tooltip>
       ),
     },
