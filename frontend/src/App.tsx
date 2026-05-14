@@ -7,6 +7,7 @@ import {
   RobotOutlined,
   BarChartOutlined,
   SettingOutlined,
+  MonitorOutlined,
 } from '@ant-design/icons';
 import zhCN from 'antd/locale/zh_CN';
 
@@ -15,6 +16,7 @@ import Tasks from './pages/Tasks';
 import Agents from './pages/Agents';
 import Reports from './pages/Reports';
 import LLMConfig from './pages/LLMConfig';
+import Observability from './pages/Observability';
 
 const { Header, Sider, Content } = Layout;
 
@@ -57,6 +59,7 @@ const App: React.FC = () => {
                 <Route path="/agents" element={<Agents />} />
                 <Route path="/reports" element={<Reports />} />
                 <Route path="/llm-config" element={<LLMConfig />} />
+                <Route path="/observability" element={<Observability />} />
               </Routes>
             </Content>
           </Layout>
