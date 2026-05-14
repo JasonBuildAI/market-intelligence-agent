@@ -6,6 +6,7 @@ import {
   FileTextOutlined,
   RobotOutlined,
   BarChartOutlined,
+  SettingOutlined,
 } from '@ant-design/icons';
 import zhCN from 'antd/locale/zh_CN';
 
@@ -13,6 +14,7 @@ import Dashboard from './pages/Dashboard';
 import Tasks from './pages/Tasks';
 import Agents from './pages/Agents';
 import Reports from './pages/Reports';
+import LLMConfig from './pages/LLMConfig';
 
 const { Header, Sider, Content } = Layout;
 
@@ -38,6 +40,9 @@ const App: React.FC = () => {
               <Menu.Item key="reports" icon={<BarChartOutlined />}>
                 <Link to="/reports">报告中心</Link>
               </Menu.Item>
+              <Menu.Item key="llm-config" icon={<SettingOutlined />}>
+                <Link to="/llm-config">模型配置</Link>
+              </Menu.Item>
             </Menu>
           </Sider>
           <Layout>
@@ -51,6 +56,7 @@ const App: React.FC = () => {
                 <Route path="/tasks/:id" element={<div>任务详情页（开发中）</div>} />
                 <Route path="/agents" element={<Agents />} />
                 <Route path="/reports" element={<Reports />} />
+                <Route path="/llm-config" element={<LLMConfig />} />
               </Routes>
             </Content>
           </Layout>
