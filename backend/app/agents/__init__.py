@@ -1,18 +1,22 @@
 """
-AI 驱动竞品分析 Agent 协作系统 - Agent 模块
+Agent 模块
 
-包含所有 Agent 实现:
-- BaseAgent: Agent 基类
-- WriterAgent: 撰写 Agent，负责生成竞品分析报告
-- ReviewerAgent: 质检 Agent，负责报告质量检查
+提供采集、分析、撰写、质检四个专职 Agent
 """
 
-from app.agents.base_agent import BaseAgent
+from app.agents.base import BaseAgent, AgentExecutionResult, AgentType, AgentStatus
+from app.agents.research_agent import ResearchAgent
+from app.agents.analysis_agent import AnalysisAgent
 from app.agents.writer_agent import WriterAgent
 from app.agents.reviewer_agent import ReviewerAgent
 
 __all__ = [
     "BaseAgent",
+    "AgentExecutionResult",
+    "AgentType",
+    "AgentStatus",
+    "ResearchAgent",
+    "AnalysisAgent",
     "WriterAgent",
     "ReviewerAgent",
 ]
